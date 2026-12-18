@@ -1,0 +1,13 @@
+{
+  "target": "samples\\safe",
+  "repo_counts": {
+    "pickle": 0,
+    "safetensors": 1,
+    "python": 0,
+    "other": 0
+  },
+  "verdict": "SAFE",
+  "recommendation": "No dangerous pickle opcodes or unsafe loader calls detected in scanned files. Still load with weights_only=True and avoid trust_remote_code unless reviewed.",
+  "pickle_scans": [],
+  "repo_findings": []
+}

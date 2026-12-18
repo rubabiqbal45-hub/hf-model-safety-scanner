@@ -1,0 +1,38 @@
+{
+  "target": "samples",
+  "repo_counts": {
+    "pickle": 1,
+    "safetensors": 1,
+    "python": 1,
+    "other": 0
+  },
+  "verdict": "UNSAFE",
+  "recommendation": "Do not load this model. Remove pickle artifacts or convert to safetensors after independent re-verification.",
+  "pickle_scans": [
+    {
+      "file": "samples\\malicious.pkl",
+      "size_bytes": 66,
+      "verdict": "UNSAFE",
+      "finding_count": 2,
+      "findings": [
+        {
+          "offset": 2,
+          "opcode": "GLOBAL",
+          "module": "nt",
+          "attribute": "system",
+          "severity": "CRITICAL",
+          "reason": "Dangerous module 'nt' referenced in pickle opcode"
+        },
+        {
+          "offset": 62,
+          "opcode": "REDUCE",
+          "module": "",
+          "attribute": "",
+          "severity": "MEDIUM",
+          "reason": "REDUCE opcode calls a callable \u2014 inspect nearby GLOBAL/STACK_GLOBAL"
+        }
+      ]
+    }
+  ],
+  "repo_findings": []
+}
