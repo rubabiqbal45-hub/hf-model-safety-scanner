@@ -1,7 +1,7 @@
 # REPORT — Hugging Face Model Safety Scanner
 
 **Project:** Static safety scanner for Hugging Face / PyTorch model artifacts  
-**Author:** Umm e Rubab Muhammad Iqbal  
+**Author:** Ummerubab Muhammad Iqbal  
 **Date:** 2026-12-18  
 **Repository:** `hf-model-safety-scanner`
 
